@@ -32,17 +32,6 @@ FinTrack adalah aplikasi manajemen keuangan pribadi berbasis Flutter untuk menca
 - **Shared Preferences / Drift settings table** — preferensi
 - **CSV + Share Plus + Path Provider** — ekspor CSV
 
-## Screenshots
-
-> Tambahkan screenshot aplikasi di folder `docs/screenshots/` dan perbarui bagian ini.
-
-| Dashboard | Transaksi | Anggaran |
-|---|---|---|
-| _screenshot_ | _screenshot_ | _screenshot_ |
-
-| Laporan | Pengaturan | Form Transaksi |
-|---|---|---|
-| _screenshot_ | _screenshot_ | _screenshot_ |
 
 ## Struktur Folder
 
@@ -135,15 +124,6 @@ flutter test
 # Build APK debug
 flutter build apk --debug
 ```
-
-## Roadmap Pengembangan
-
-- [ ] Sinkronisasi cloud opsional.
-- [ ] Notifikasi pengingat anggaran lokal.
-- [ ] Multi-wallet / multi-akun.
-- [ ] Ekspor PDF.
-- [ ] Grafik tren multi-bulan.
-- [ ] Backup/restore data.
 
 ## Lisensi
 
